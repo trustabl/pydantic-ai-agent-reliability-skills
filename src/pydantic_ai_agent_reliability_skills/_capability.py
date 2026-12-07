@@ -19,7 +19,7 @@ _FORGE_INSTRUCTIONS = (
     'again with `policy` naming the SDK you are using.'
 )
 
-_ENGINE_VERSION = '0.1.17'
+_ENGINE_VERSION = '0.1.18'
 
 
 @dataclass

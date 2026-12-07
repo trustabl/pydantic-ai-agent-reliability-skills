@@ -20,5 +20,5 @@ __all__ = [
     'parse_stamp',
 ]
 
-ENGINE_VERSION = '0.1.17'
+ENGINE_VERSION = '0.1.18'
 """Analyzer release this package is pinned to. Kept in step with `[tool.trustabl]`."""
