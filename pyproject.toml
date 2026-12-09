@@ -28,7 +28,7 @@ Issues = "https://github.com/trustabl/pydantic-ai-agent-reliability-skills/issue
 # the package version because the two change for different reasons: a packaging
 # fix must not imply a new engine, and an engine bump must not imply new code.
 [tool.trustabl]
-engine-version = "0.1.17"
+engine-version = "0.1.18"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/pydantic_ai_agent_reliability_skills"]
